@@ -1,3 +1,5 @@
+> **This repository has moved.** The case study now lives with the source code in [ywtzdev/taxi-platform](https://github.com/ywtzdev/taxi-platform/tree/main/case-studies/callme). This repo is archived.
+
 # Call Me Taxi: Ride-Hailing Platform Engineering Case Study
 
 > A ride-hailing platform live in Yangon: a native Android app for customers, drivers and operations staff (about 1,000 drivers), with **callme-core**, the self-hosted backend I built to replace a managed Backend-as-a-Service.
